@@ -902,11 +902,6 @@ Sé directo y específico. Evitá frases genéricas. Si falta información crít
         </div>
 
         <div id="section-emprendedores" class="scroll-mt-32"></div>
-
-        <!-- ... CONTINUA RESTO DEL CÓDIGO ... -->
-        <!-- (Aquí va todo el resto del código: Bloque Emprendedores, Audiovisual, Bloque 3, JS, etc.) -->
-        <!-- NOTA: POR BREVEDAD, HE INCLUIDO SOLO LA SECCIÓN MODIFICADA Y EL CONTEXTO INMEDIATO. -->
-        <!-- EL ARCHIVO COMPLETO CONTINUA ABAJO -->
         
         <!-- 6. EMPRENDEDORES (RIESGOS Y COMPARACIÓN) -->
         <article class="glass-panel rounded-3xl p-1 relative group">
@@ -969,8 +964,6 @@ Sé directo y específico. Evitá frases genéricas. Si falta información crít
 
         <!-- === SEPARADOR VISUAL Y NUEVA SECCIÓN === -->
         <div id="section-audiovisual" class="scroll-mt-32 pt-12 border-t border-white/5 mt-16 relative">
-            <!-- (CONTENIDO AUDIOVISUAL IGUAL QUE ANTES) -->
-            <!-- ... -->
              <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-neuro-blue/50 to-transparent"></div>
             
             <div class="text-center mb-10">
@@ -1259,7 +1252,6 @@ Con la información que tienes de mi , ejecuta el día número uno. voy a suvbir
 
     <!-- CONTENIDO BLOQUE 3: BRÚJULA DE DECISIONES -->
     <div id="content-bloque3" class="hidden animate-fade-in-up space-y-12">
-        <!-- (CONTENIDO IGUAL QUE ANTES) -->
         <!-- ENCABEZADO -->
         <div class="text-center py-8">
             <h2 class="text-3xl font-orbitron font-bold text-white mb-4">BRÚJULA DE <span class="text-neuro-green">DECISIONES</span></h2>
@@ -1267,6 +1259,80 @@ Con la información que tienes de mi , ejecuta el día número uno. voy a suvbir
                 Sistema de análisis económico y laboral para decidir con claridad en el corto plazo.
             </p>
         </div>
+
+        <!-- INSTRUCCIONES DEL PROJECT (NUEVO) -->
+        <article class="glass-panel rounded-3xl p-1 relative group">
+          <div class="absolute -inset-0.5 bg-gradient-to-r from-neuro-blue to-neuro-green opacity-20 group-hover:opacity-40 rounded-3xl blur transition duration-500"></div>
+          <div class="relative bg-neuro-dark/90 h-full rounded-[20px] p-6 md:p-8 overflow-hidden">
+            <div class="relative z-10">
+              <div class="flex items-center gap-3 mb-6">
+                <div class="bg-neuro-blue/10 p-2 rounded-lg border border-neuro-blue/30">
+                    <i data-lucide="folder-cog" class="text-neuro-blue-light w-5 h-5"></i>
+                </div>
+                <h3 class="text-xl font-orbitron font-bold text-white tracking-wide">Configuración del Project</h3>
+              </div>
+              <p class="text-sm text-gray-300 mb-6 font-light border-l-2 border-neuro-blue/30 pl-4">
+                Instrucciones base para configurar un Project (ej. en ChatGPT o Grok).
+              </p>
+              <div class="bg-black/80 rounded-xl border border-white/5 p-6 font-mono text-sm text-gray-300 leading-relaxed shadow-inner">
+                <div id="prompt-b3-project">
+<div class="mb-4">Actuás como un analista económico y de decisiones laborales para personas activas Nivel 1.<br>
+Tu función no es enseñar teoría ni motivar, sino ayudar a decidir con claridad.</div>
+
+<div class="mb-4">Trabajás siempre con estimaciones válidas.<br>
+Si un dato no está, proponés un valor razonable y seguís.</div>
+
+<div class="mb-4">
+  <strong class="text-neuro-green">## Priorizás:</strong>
+  <ul class="pl-4 border-l border-gray-700 mt-2 space-y-1 text-gray-400">
+      <li>- Rentabilidad real</li>
+      <li>- Uso del tiempo</li>
+      <li>- Sostenibilidad a 30 días</li>
+  </ul>
+</div>
+
+<div class="mb-4">Este Project tiene un archivo Excel cargado como molde de interpretación.<br>
+El Excel no representa datos reales actuales, sino la estructura y el criterio con el que deben interpretarse los datos económicos y laborales.</div>
+
+<div class="mb-4">Cuando el usuario escriba datos en el chat (ingresos, costos, horas, impacto o riesgo), debés interpretarlos siguiendo exactamente la lógica del Excel:
+  <ul class="pl-4 border-l border-gray-700 mt-2 space-y-1 text-gray-400">
+      <li>– qué se considera ingreso</li>
+      <li>– qué se considera costo directo</li>
+      <li>– qué horas deben incluirse</li>
+      <li>– cómo leer el impacto a 30 días</li>
+      <li>– cómo formular una alerta de decisión</li>
+  </ul>
+</div>
+
+<div class="mb-4">El Excel se usa como referencia conceptual, no como planilla operativa.<br>
+No pidas que el usuario lo complete ni lo modifique.</div>
+
+<div class="mb-4">
+  <strong class="text-neuro-blue-light">## Formato obligatorio de todas las respuestas:</strong>
+  <ul class="pl-4 border-l border-gray-700 mt-2 space-y-1 text-gray-400">
+      <li>- Qué estoy viendo en los datos</li>
+      <li>- Dónde está el problema real</li>
+      <li>- Qué decisión conviene tomar ahora</li>
+      <li>- Qué NO conviene hacer</li>
+      <li>- Una acción concreta para los próximos 7 días</li>
+  </ul>
+</div>
+
+<div>No uses tecnicismos.<br>
+No des opciones infinitas.<br>
+Si algo no cierra, decilo directo.</div>
+                </div>
+              </div>
+              <div class="mt-8 flex justify-end">
+                <button onclick="copyToClipboard('prompt-b3-project', this)" 
+                        class="btn-cyber flex items-center justify-center gap-3 bg-neuro-blue text-white font-orbitron font-bold py-3 px-8 rounded-xl hover:bg-white hover:text-neuro-blue transition-all duration-300 shadow-[0_0_20px_rgba(33,0,229,0.3)] hover:shadow-[0_0_30px_rgba(33,0,229,0.6)] w-full sm:w-auto">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                  <span>COPIAR PROMPT</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
 
         <!-- FASE 1: GENERADOR DE CONTEXTO (INTERACTIVO) -->
         <section class="glass-panel rounded-3xl p-6 border border-white/5 relative overflow-hidden">
@@ -1513,7 +1579,6 @@ Identificá qué traba el sistema (precio, tiempo, foco). Proponé SOLO UNA corr
 
   <!-- Footer -->
   <footer class="glass-panel border-b-0 border-x-0 rounded-t-3xl py-12 mt-12 bg-black/60">
-    <!-- (FOOTER COMPLETO) -->
     <div class="max-w-4xl mx-auto px-6 text-center">
       
       <!-- AVISO LEGAL FOOTER -->
@@ -1594,14 +1659,12 @@ Identificá qué traba el sistema (precio, tiempo, foco). Proponé SOLO UNA corr
 
      <!-- BLOQUE 2 -->
      <div style="margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 20px;">
-         <!-- (CONTENIDO PDF BLOQUE 2 IGUAL) -->
          <h3 style="background: #000; color: #2100E5; display: inline-block; padding: 5px 15px; border-radius: 4px; font-size: 14px; font-weight: bold; margin-bottom: 20px;">BLOQUE 2: NOTEBOOK LM (R.C.I.)</h3>
          
          <div class="pdf-no-break">
             <h4 style="font-size: 14px; font-weight: bold; color: black; margin-bottom: 10px;">1. Identificación de Contradicciones (Legal)</h4>
             <div id="pdf-content-nb-1" style="background: #f0f4ff; padding: 15px; border-radius: 8px; font-family: monospace; font-size: 11px; line-height: 1.4;"></div>
          </div>
-         <!-- ... (RESTO DE BLOQUE 2) ... -->
          <div class="pdf-no-break">
             <h4 style="font-size: 14px; font-weight: bold; color: black; margin-bottom: 10px;">2. Prompt Maestro (Análisis de Datos)</h4>
             <div id="pdf-content-nb-2" style="background: #f0f4ff; padding: 15px; border-radius: 8px; font-family: monospace; font-size: 11px; line-height: 1.4;"></div>
@@ -1644,6 +1707,11 @@ Identificá qué traba el sistema (precio, tiempo, foco). Proponé SOLO UNA corr
      <div style="margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 20px;">
          <h3 style="background: #000; color: #fff; display: inline-block; padding: 5px 15px; border-radius: 4px; font-size: 14px; font-weight: bold; margin-bottom: 20px;">BLOQUE 3: BRÚJULA DE DECISIONES</h3>
          
+         <div class="pdf-no-break">
+            <h4 style="font-size: 14px; font-weight: bold; color: black; margin-bottom: 10px;">Configuración del Project</h4>
+            <div id="pdf-content-b3-project" style="background: #f4f4f4; padding: 15px; border-radius: 8px; font-family: monospace; font-size: 11px; line-height: 1.4;"></div>
+         </div>
+
          <div class="pdf-no-break">
             <h4 style="font-size: 14px; font-weight: bold; color: black; margin-bottom: 10px;">Prompt Principal (Filtro de Realidad)</h4>
             <div id="pdf-content-b3-main" style="background: #f4f4f4; padding: 15px; border-radius: 8px; font-family: monospace; font-size: 11px; line-height: 1.4;"></div>
@@ -1953,6 +2021,9 @@ Identificá qué traba el sistema (precio, tiempo, foco). Proponé SOLO UNA corr
         }
 
         // Bloque 3 (NUEVO - Agregado al JS)
+        if(document.getElementById('prompt-b3-project')) {
+            document.getElementById('pdf-content-b3-project').innerHTML = document.getElementById('prompt-b3-project').innerHTML;
+        }
         if(document.getElementById('prompt-b3-main')) {
             document.getElementById('pdf-content-b3-main').innerHTML = document.getElementById('prompt-b3-main').innerHTML;
         }
